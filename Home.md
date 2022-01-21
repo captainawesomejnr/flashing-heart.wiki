@@ -1,2 +1,1 @@
-Welcome to the flashing-heart wiki!
-Right now flashing-heart is in its pre-release stage. Just remember that this is **buggy** and may not work as expected. In the case of an error please tell me what the issue is through the ‘issues’ tab. 
+Welcome to the flashing-heart wiki, where you can learn what’s happening!
